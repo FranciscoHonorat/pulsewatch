@@ -1,0 +1,38 @@
+{
+  "name": "pulsewatch",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "lint": "eslint .",
+    "arch": "depcruise src --config .dependency-cruiser.cjs --output-type err-long",
+    "prepare": "husky"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@eslint-react/eslint-plugin": "^5.30.8",
+    "@eslint/css": "^2.0.1",
+    "@eslint/js": "^10.0.1",
+    "@eslint/json": "^2.1.2",
+    "@eslint/markdown": "^9.0.0",
+    "@eslint/shell": "^0.1.2",
+    "@types/node": "^26.6.11",
+    "dependency-cruiser": "^18.9.0",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-prettier": "^5.5.7",
+    "globals": "^17.15.0",
+    "husky": "^9.1.7",
+    "prettier": "3.10.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0"
+  }
+}
