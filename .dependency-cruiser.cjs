@@ -1,8 +1,8 @@
-/** @type {import('dependcy-cruiser').IConfiguration} */
+/** @type {import('dependency-cruiser').IConfiguration} */
 module.exports = {
     forbidden: [
         {
-            name: 'no-circular-dependecies',
+            name: 'no-circular-dependencies',
             severity: 'error',
             comment: 'Circular dependencies cause partial module initialization and tight coupling',
             from: {},
